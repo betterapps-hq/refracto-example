@@ -8,6 +8,7 @@
     "storybook": "storybook dev --port 6006"
   },
   "devDependencies": {
+    "@better-apps/refracto-cli": "^0.2.1",
     "@storybook/react-vite": "11.1.0",
     "react": "^19.2.7",
     "react-dom": "^19.2.7",
