@@ -2,7 +2,7 @@ name: Refracto publish
 
 on:
   workflow_run:
-    workflows: [Refracto]
+    workflows: [Refracto, Self-hosted Refracto]
     types: [requested, completed]
 
 jobs:
@@ -15,4 +15,7 @@ jobs:
       id-token: write
     uses: betterapps-hq/refracto-github-action/.github/workflows/dashboard.yml@v0
     with:
-      address: https://app.refracto.dev/projects/j1k32s1seiai8lge373l
+      address: >-
+        ${{ github.event.workflow_run.path == '.github/workflows/self-hosted.yml' &&
+        'https://selfhost-test.refracto.dev/projects/demo' ||
+        'https://app.refracto.dev/projects/j1k32s1seiai8lge373l' }}
