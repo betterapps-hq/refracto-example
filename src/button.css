@@ -1,0 +1,18 @@
+.save {
+  padding: 12px 20px;
+  border: 0;
+  border-radius: 8px;
+  background: #2549ba;
+  color: white;
+  font: 600 16px/1.5 system-ui, sans-serif;
+  cursor: pointer;
+}
+
+.save:hover {
+  background: #18348c;
+}
+
+.save:focus-visible {
+  outline: 3px solid #10205a;
+  outline-offset: 3px;
+}

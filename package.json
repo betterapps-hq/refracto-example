@@ -1,0 +1,17 @@
+{
+  "name": "refracto-example",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:storybook": "storybook build --disable-telemetry",
+    "storybook": "storybook dev --port 6006"
+  },
+  "devDependencies": {
+    "@storybook/react-vite": "11.1.0",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7",
+    "storybook": "11.1.0",
+    "vite": "^8.0.0"
+  }
+}
