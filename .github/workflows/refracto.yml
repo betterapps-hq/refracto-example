@@ -8,6 +8,7 @@ on:
 
 jobs:
   refracto:
+    name: Refracto review
     permissions:
       contents: read
       actions: read
