@@ -1,0 +1,23 @@
+name: Self-hosted Refracto
+
+on:
+  workflow_dispatch:
+    inputs:
+      capture-on:
+        description: Where to process screenshots
+        type: choice
+        options: [refracto, github]
+        default: refracto
+        required: true
+
+jobs:
+  compare:
+    permissions:
+      contents: read
+      actions: read
+      id-token: write
+    uses: betterapps-hq/refracto-github-action/.github/workflows/review.yml@v0
+    with:
+      dashboard: https://selfhost-test.refracto.dev
+      project-id: demo
+      capture-on: ${{ inputs.capture-on }}
