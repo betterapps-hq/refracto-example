@@ -2,14 +2,14 @@
   padding: 12px 20px;
   border: 0;
   border-radius: 8px;
-  background: #2549ba;
+  background: #5a32b6;
   color: white;
   font: 600 16px/1.5 system-ui, sans-serif;
   cursor: pointer;
 }
 
 .save:hover {
-  background: #18348c;
+  background: #392078;
 }
 
 .save:focus-visible {
